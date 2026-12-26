@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <code> Large Language Models · Search & Recommendation · Personalized Generation</code>
+    <code> Large Language Models · Agentic RecSys · Search & Recommendation</code>
     <code> Shanghai, China</code>
   </p>
 </div>
