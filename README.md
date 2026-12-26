@@ -42,7 +42,7 @@
   <li>
     <span aria-label="Xiaohongshu">🍠</span>
     <strong>Xiaohongshu · Community Home</strong><br/>
-    <sub>Algorithm Engineer Intern · 2025.01 — 2025.05</sub>
+    <sub>Algorithm Engineer Intern · 2025.01 — 2025.03</sub>
   </li>
 </ul>
 
