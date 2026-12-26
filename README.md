@@ -59,7 +59,7 @@
     <strong>Chongqing University of Posts and Telecommunications</strong><br/>
     <sub>Bachelor's Degree · 2019.09 — 2023.06</sub>
   </li>
-</ul> -->
+</ul> 
 
 </td>
 <td valign="top" width="52%">
