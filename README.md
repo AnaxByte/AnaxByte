@@ -32,7 +32,7 @@
   </li>
 </ul>
 
-#### 🏆 Competitions
+<!-- #### 🏆 Competitions
 
 <ul>
   <li>
@@ -46,7 +46,7 @@
 </ul>
 
 </td>
-<td valign="top" width="48%">
+<td valign="top" width="48%"> -->
 
 #### 💼 Work Experience
 
