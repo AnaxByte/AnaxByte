@@ -1,75 +1,13 @@
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&width=560&lines=Hi%2C+I'm+AnaxByte.+AI+Algorithm+Engineer"
-    alt="Hi, I'm AnaxByte. AI Algorithm Engineer."
-  />
-
-  <p>
-    <img
-      src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
-      width="28"
-      height="28"
-      alt="Waving hand"
-    />
-    <strong>I'm currently focused on Agents that reason and generalize.</strong>
-  </p>
-
-  <p>
-    <code> Large Language Models · Agentic RecSys · Search & Recommendation</code>
-    <code> Shanghai, China</code>
-  </p>
-</div>
-
 <table>
 <tr>
-<td valign="top" width="48%">
-
-#### 💼 Work Experience
-
-<ul>
-  <li>
-    <img src="https://cdn.simpleicons.org/bytedance" width="13" height="13" alt="ByteDance"/>
-    <img src="https://cdn.simpleicons.org/tiktok/FE2C55" width="13" height="13" alt="Douyin"/>
-    <strong>ByteDance · Search & E-commerce</strong><br/>
-    <sub>Algorithm Engineer · 2026.04 — Present</sub>
-  </li>
-  <li>
-    <img src="https://cdn.simpleicons.org/qq" width="13" height="13" alt="Tencent QQ"/>
-    <img src="https://cdn.simpleicons.org/wechat" width="13" height="13" alt="WeChat"/>
-    <strong>Tencent · WeChat Pay</strong><br/>
-    <sub>Algorithm Engineer Intern · 2025.05 — 2025.09</sub>
-  </li>
-  <li>
-    <span aria-label="Xiaohongshu">🍠</span>
-    <strong>Xiaohongshu · Community Home</strong><br/>
-    <sub>Algorithm Engineer Intern · 2025.01 — 2025.03</sub>
-  </li>
-</ul>
-
-#### 🎓 Education
-
-<ul>
-  <li>
-    <img src="./assets/fudan-university.svg" width="13" height="13" alt="Fudan University"/>
-    <strong>Fudan University</strong><br/>
-    <sub>Master's Degree · 2023.09 — 2026.06</sub>
-  </li>
-  <li>
-    <img src="./assets/cqupt.png" width="13" height="13" alt="Chongqing University of Posts and Telecommunications"/>
-    <strong>Chongqing University of Posts and Telecommunications</strong><br/>
-    <sub>Bachelor's Degree · 2019.09 — 2023.06</sub>
-  </li>
-</ul> 
-
-</td>
 <td valign="top" width="52%">
 
 #### 💻 Open Source
 
 <ul>
   <li>
-    ✨ <strong><a href="https://github.com/AnaxByte/AI-SkillUp">AI SkillUp</a></strong><br/>
-    <sub>A practical skill tree for learning and building in the AI age.</sub>
+    ✨ <strong><a href="https://github.com/AnaxByte/Awesom-Agentic-RecSys">Awesome-Agentic-ResSys</a></strong><br/>
+    <sub>This repository introduces Agentic Recommendation Systems, exploring the latest advances in academic research and real-world industrial applications.</sub>
   </li>
 </ul>
 
@@ -104,6 +42,46 @@
   <li>
     <strong>Kuaishou LLM-Rec Challenge 2026</strong><br/>
     <sub>OneReason0.8B Post-Training · Top 1%</sub>
+  </li>
+</ul>
+
+</td>
+<td valign="top" width="48%">
+
+#### 💼 Work Experience
+
+<ul>
+  <li>
+    <img src="https://cdn.simpleicons.org/bytedance" width="13" height="13" alt="ByteDance"/>
+    <img src="https://cdn.simpleicons.org/tiktok/FE2C55" width="13" height="13" alt="Douyin"/>
+    <strong>ByteDance · Search & E-commerce</strong><br/>
+    <sub>Algorithm Engineer · 2026.04 — Present</sub>
+  </li>
+  <li>
+    <img src="https://cdn.simpleicons.org/qq" width="13" height="13" alt="Tencent QQ"/>
+    <img src="https://cdn.simpleicons.org/wechat" width="13" height="13" alt="WeChat"/>
+    <strong>Tencent · WeChat Pay</strong><br/>
+    <sub>Algorithm Engineer Intern · 2025.05 — 2025.09</sub>
+  </li>
+  <li>
+    <span>🍠</span>
+    <strong>Xiaohongshu · Community Home</strong><br/>
+    <sub>Algorithm Engineer Intern · 2025.01 — 2025.03</sub>
+  </li>
+</ul>
+
+#### 🎓 Education
+
+<ul>
+  <li>
+    <img src="./assets/fudan-university.svg" width="13" height="13" alt="Fudan University"/>
+    <strong>Fudan University</strong><br/>
+    <sub>Master's Degree · 2023.09 — 2026.06</sub>
+  </li>
+  <li>
+    <img src="./assets/cqupt.png" width="13" height="13" alt="Chongqing University of Posts and Telecommunications"/>
+    <strong>Chongqing University of Posts and Telecommunications</strong><br/>
+    <sub>Bachelor's Degree · 2019.09 — 2023.06</sub>
   </li>
 </ul>
 
