@@ -1,6 +1,31 @@
+<div align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&width=560&lines=Hi%2C+I'm+AnaxByte.+AI+Algorithm+Engineer"
+    alt="Hi, I'm AnaxByte. AI Algorithm Engineer."
+  />
+  <p>
+    <img
+      src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
+      width="28"
+      height="28"
+      alt="Waving hand"
+    />
+    <strong>I'm currently focused on Agents that reason and generalize.</strong>
+  </p>
+
+  <p>
+    <code> Large Language Models · Search & Recommendation · Personalized Generation</code>
+    <code> Shanghai, China</code>
+  </p>
+</div>
+
 <table>
 <tr>
-<td valign="top" width="52%">
+<td valign="top" width="48%">
+
+<!-- <table>
+<tr>
+<td valign="top" width="52%"> -->
 
 #### 💻 Open Source
 
