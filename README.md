@@ -32,7 +32,7 @@
   </li>
 </ul>
 
-<!-- #### 🏆 Competitions
+<!-- <#### 🏆 Competitions
 
 <ul>
   <li>
@@ -43,10 +43,10 @@
     <strong>Kuaishou LLM-Rec Challenge 2026</strong><br/>
     <sub>OneReason0.8B Post-Training · Top 1%</sub>
   </li>
-</ul>
+</ul> -->
 
 </td>
-<td valign="top" width="48%"> -->
+<td valign="top" width="48%">
 
 #### 💼 Work Experience
 
